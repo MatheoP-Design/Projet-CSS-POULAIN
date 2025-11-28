@@ -13,7 +13,6 @@ export function CategoryCard({ label, badge, imageSrc, imageAlt }) {
                 </p>
             </CardBody>
 
-            {/* Image en bas */}
             {imageSrc && (
                 <div className="h-32 w-full overflow-hidden">
                     <img

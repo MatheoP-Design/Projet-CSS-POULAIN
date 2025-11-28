@@ -50,7 +50,6 @@ export default function Panier() {
             {cartItems.map((item) => (
               <Card key={item.id} className="shadow-sm hover:shadow-md transition">
                 <CardBody className="flex flex-col md:flex-row gap-3 p-3 md:p-4">
-                  {/* Image produit */}
                   <div className="w-full md:w-28 h-28 md:h-32 flex-shrink-0 overflow-hidden rounded-lg bg-slate-100">
                     <img
                       src={item.images[0]}

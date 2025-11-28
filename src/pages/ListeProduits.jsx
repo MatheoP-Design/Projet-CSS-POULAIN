@@ -44,7 +44,6 @@ export default function ProductListGroot() {
       <SiteHeader />
 
       <main className="mx-auto max-w-6xl px-4 py-8 space-y-6">
-        {/* Titre */}
         <header className="flex items-center justify-between gap-4">
           <div>
             <h1 className="text-2xl font-semibold tracking-tight text-slate-900">
@@ -103,7 +102,6 @@ export default function ProductListGroot() {
             const productReview = reviews[product.id] || { rating: 0, count: 0 };
             return (
               <Card key={product.id}>
-                {/* Image */}
                 <div className="relative aspect-[4/5] overflow-hidden rounded-t-lg bg-slate-100">
                   <img
                     src={product.images[0]}
@@ -118,11 +116,9 @@ export default function ProductListGroot() {
                 </div>
 
                 <CardBody className="space-y-2 mt-3">
-                  {/* Titre et description */}
                   <h2 className="text-base font-semibold text-slate-900">{product.name}</h2>
                   <p className="text-xs text-slate-600 line-clamp-3">{product.description}</p>
 
-                  {/* Note avec étoiles */}
                   <div className="flex items-center gap-2 text-xs">
                     <div className="flex">
                       {Array.from({ length: 5 }).map((_, i) => (
@@ -137,7 +133,6 @@ export default function ProductListGroot() {
                     <span className="text-slate-500">({productReview.count})</span>
                   </div>
 
-                  {/* Prix */}
                   <ProductPrice price={product.price} discount={product.discount} />
 
                   <button className="w-full mt-3 bg-green-700 text-white py-2 rounded hover:bg-green-800">
